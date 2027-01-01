@@ -1,0 +1,22 @@
+{
+  "name": "Slovak Open Handball 2027",
+  "short_name": "SOH 2027",
+  "start_url": "/2027/",
+  "display": "fullscreen",
+  "background_color": "#f3f4f6",
+  "theme_color": "#f3f4f6",
+  "icons": [
+    {
+      "src": "/2027/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/2027/icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
